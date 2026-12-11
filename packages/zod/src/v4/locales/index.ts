@@ -12,6 +12,7 @@ export { default as el } from "./el.js";
 export { default as en } from "./en.js";
 export { default as eo } from "./eo.js";
 export { default as es } from "./es.js";
+export { default as eu } from "./eu.js";
 export { default as fa } from "./fa.js";
 export { default as fi } from "./fi.js";
 export { default as fr } from "./fr.js";

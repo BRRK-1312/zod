@@ -27,6 +27,7 @@
     "./v4/locales/en": "./src/v4/locales/en.ts",
     "./v4/locales/eo": "./src/v4/locales/eo.ts",
     "./v4/locales/es": "./src/v4/locales/es.ts",
+    "./v4/locales/eu": "./src/v4/locales/eu.ts",
     "./v4/locales/fa": "./src/v4/locales/fa.ts",
     "./v4/locales/fi": "./src/v4/locales/fi.ts",
     "./v4/locales/fr-CA": "./src/v4/locales/fr-CA.ts",
